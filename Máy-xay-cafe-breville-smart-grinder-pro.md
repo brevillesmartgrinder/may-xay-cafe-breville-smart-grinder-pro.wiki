@@ -12,12 +12,12 @@ Máy xay cafe Breville Smart Grinder Pro có nhiều chế độ cài đặt xay
 
 ## Thông số kỹ thuật máy xay cafe Breville Smart Grinder Pro:
 Thương hiệu: Breville
-Xuất xứ: Úc
-Công suất: 165W
-Công suất xay: 7kg/h
-Điện áp: 220V – 50Hz
-Kích thước: 22cm x 16cm x 39cm (Dài, rộng,cao)
-Trọng lượng: 2.5Kg
-Đường kính lưỡi dao: 58mm
-Hộp chứa cafe: 450g
-Bảo hành: 1 năm
+* Xuất xứ: Úc
+* Công suất: 165W
+* Công suất xay: 7kg/h
+* Điện áp: 220V – 50Hz
+* Kích thước: 22cm x 16cm x 39cm (Dài, rộng,cao)
+* Trọng lượng: 2.5Kg
+* Đường kính lưỡi dao: 58mm
+* Hộp chứa cafe: 450g
+* Bảo hành: 1 năm
